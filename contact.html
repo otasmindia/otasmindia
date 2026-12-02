@@ -9,9 +9,14 @@
   <style>
     /* Match the shared page layout, header, navigation and footer used on services.html */
     .site-header{width:100%;min-height:110px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:32px;padding:8px max(32px, calc((100% - 1440px) / 2));background:#fff;border-bottom:1px solid rgba(20,40,60,.10)}
-    .site-header .brand{display:inline-flex;align-items:center;flex:0 0 auto;text-decoration:none;min-width:0}
+    .site-header .brand{display:inline-flex;align-items:center;flex:0 0 auto;gap:14px;text-decoration:none;min-width:0}
     .site-header .site-logo{display:block;width:auto;max-width:min(300px,55vw);height:96px;object-fit:contain;object-position:left center}
+    .site-header .brand-tagline{white-space:nowrap;color:#0b5d83;font-size:16px;font-weight:600;line-height:1.35}
     .site-header .nav{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:nowrap}
+    @media (max-width:960px) and (min-width:761px){
+      .site-header{flex-wrap:wrap;row-gap:6px}
+      .site-header .nav{width:100%;justify-content:space-between}
+    }
     .site-header .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 17px;border-radius:7px;color:#26384a;font-size:14px;font-weight:600;letter-spacing:.01em;text-decoration:none;white-space:nowrap;transition:background-color .2s ease,color .2s ease}
     .site-header .nav a:hover,.site-header .nav a.active{color:#0b5d83;background:#edf5f8}
     .site-header .menu-toggle{display:none}
@@ -33,11 +38,16 @@
     @media(max-width:760px){
       .site-header{min-height:96px;padding:8px 18px;flex-wrap:wrap;gap:14px}
       .site-header .site-logo{height:80px;max-width:65vw}
+      .site-header .brand-tagline{font-size:clamp(10px,3vw,14px)}
       .site-header .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(20,40,60,.18);border-radius:7px;background:#fff;color:#17384c;font-size:22px;cursor:pointer}
       .site-header .nav{gap:4px}
       .section{width:calc(100% - 36px)}
       .contact-layout{grid-template-columns:1fr;gap:24px}
       footer{padding-left:18px;padding-right:18px}
+    }
+    @media(max-width:400px){
+      .site-header .brand{gap:8px}
+      .site-header .site-logo{height:60px;max-width:45vw}
     }
     @media(max-width:560px){
       .site-header .nav{display:flex;width:100%;justify-content:space-between;gap:3px}
@@ -120,6 +130,7 @@
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="OTASM Innovations and Services LLP home">
       <img class="site-logo" src="OTASM_logo.png" alt="OTASM Innovations and Services LLP">
+      <span class="brand-tagline">Enabling a Smarter, Connected Future.</span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
@@ -165,7 +176,7 @@
     <div class="footer-brand">
       <img class="footer-logo" src="OTASM_logo.png" alt="OTASM Innovations and Services LLP">
     </div>
-    <p>Creating sustainable and reliable solutions.</p>
+    <p>Enabling a Smarter, Connected Future.</p>
     <div class="footer-bottom">
       <span>© <span id="year"></span> OTASM Innovations and Services LLP</span>
       <span>Pune, Maharashtra, India</span>

@@ -25,6 +25,7 @@
       display: inline-flex;
       align-items: center;
       flex: 0 0 auto;
+      gap: 14px;
       text-decoration: none;
       min-width: 0;
     }
@@ -37,6 +38,13 @@
       object-fit: contain;
       object-position: left center;
     }
+    .site-header .brand-tagline {
+      white-space: nowrap;
+      color: #0b5d83;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
 
     .site-header .nav {
       display: flex;
@@ -44,6 +52,16 @@
       justify-content: flex-end;
       gap: 8px;
       flex-wrap: nowrap;
+    }
+    @media (max-width: 960px) and (min-width: 761px) {
+      .site-header {
+        flex-wrap: wrap;
+        row-gap: 6px;
+      }
+      .site-header .nav {
+        width: 100%;
+        justify-content: space-between;
+      }
     }
 
     .site-header .nav a {
@@ -126,6 +144,9 @@
         height: 80px;
         max-width: 65vw;
       }
+      .site-header .brand-tagline {
+        font-size: clamp(10px, 3vw, 14px);
+      }
 
       .site-header .menu-toggle {
         display: inline-flex;
@@ -143,6 +164,17 @@
 
       .site-header .nav {
         gap: 4px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .site-header .brand {
+        gap: 8px;
+      }
+
+      .site-header .site-logo {
+        height: 60px;
+        max-width: 45vw;
       }
     }
 
@@ -246,6 +278,7 @@
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="OTASM Innovations and Services LLP home">
       <img class="site-logo" src="OTASM_logo.png" alt="OTASM Innovations and Services LLP">
+      <span class="brand-tagline">Enabling a Smarter, Connected Future.</span>
     </a>
     <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
@@ -353,7 +386,7 @@
 
   <footer>
     <div class="footer-brand"><strong>OTASM Innovations and Services LLP</strong></div>
-    <p>Embedded Engineering · Data Analysis &amp; AI · Smart Connected Systems · Control &amp; Automation</p>
+    <p>Enabling a Smarter, Connected Future.</p>
     <div class="footer-bottom">
       <span>© <span id="year"></span> OTASM Innovations and Services LLP. All rights reserved.</span>
       <span><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="about.html">About</a> &nbsp;·&nbsp; <a href="services.html">Services</a> &nbsp;·&nbsp; <a href="contact.html">Contact Us</a></span>

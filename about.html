@@ -394,6 +394,24 @@
       }
     }
 
+    /* Compact founder profile; leave other service cards unchanged. */
+    main > .section.leadership .service-grid {
+      width: 100%;
+      max-width: 420px !important;
+      grid-template-columns: minmax(0, 1fr);
+      margin-top: 18px;
+    }
+    .leadership .service-card {
+      height: auto;
+      padding: 20px;
+    }
+    .leadership .service-card img {
+      width: 130px !important;
+      margin-top: 12px !important;
+      margin-bottom: 12px !important;
+    }
+    .leadership .service-card h3 { margin: 8px 0; }
+    .leadership .service-card p { margin: 6px 0; line-height: 1.55; }
   </style>
 
   <link rel="canonical" href="https://www.otasmindia.com/about.html">
@@ -465,7 +483,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section leadership">
       <p class="eyebrow">OUR LEADERSHIP</p>
       <div class="service-grid">
         <article class="service-card">
